@@ -1,0 +1,8 @@
+sanpham=MiniToolTien
+phienban=1.04.6
+game=6b37356a
+tengame=1.0.4
+file=MiniToolTien-1.04.6.zip
+co=152813
+sha256=25754ab5999e4c5891d82a874a513a576445f44feb1547d5aa103c3716160785
+ky=m2HPAjnBYH6YHJnl5D5sg6AnL/JFfgG8NJMLcCW8hxMq0gMJFp0bceoVAKpoO5MS26M/xqu8m9MEC1JEcKcciA==

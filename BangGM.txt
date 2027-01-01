@@ -1,0 +1,8 @@
+sanpham=BangGM
+phienban=1.04.6
+game=6b37356a
+tengame=1.0.4
+file=BangGM-1.04.6.zip
+co=4235962
+sha256=f32152dded7bfa5b0872fbacd4e496872507fa0ac5c4e93e4c4d6509cbfdd64f
+ky=gD2vJLfD/CNWKn1FmufaF41uzyL0WphQUdbugCc/tZyAK3AyWi9mKN393JlmDjxrkh9JnrzDunC34FEIL4NcyQ==
