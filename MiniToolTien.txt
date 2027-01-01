@@ -1,10 +1,10 @@
 sanpham=MiniToolTien
-phienban=1.04.7
+phienban=1.04.9
 game=6b37356a
 tengame=1.0.4
-file=MiniToolTien-1.04.7.zip
-co=172831
-sha256=b9988e4139134af420ea95a01e5ff3a58ed9d7443212c2a23668d4cf4dc58933
-moi=Học kỹ năng theo nghề: chọn kỹ năng và cấp muốn học, tool tự lấy sách, thêm điểm và học giúp bạn
+file=MiniToolTien-1.04.9.zip
+co=176463
+sha256=9ff16022e95bb89ae4d3d443ad8ff9b59744a84b10543f385fc26c6ecee67b8b
+moi=Thêm tab Nhân vật với nút Gọi đi train: đưa cả tổ đội tới đúng chỗ bạn đang đứng, kể cả người ở bản đồ khác
 moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
-ky=Mwco2koWxhLyrSdwsckbSSUPGRTFNZ8+KO+d2G0lZA2tE+120EHNi2jo4tF0ERwawcXdjplq83XEfvx4sD05Mw==
+ky=zHBlvIz8NbvDXR4mYPWxIcvURv0uCWB7Vp3XJBO0lLzbHGjeqEJOu9h8kq+6YvHnMiDY/Rim1tMwbiEgBOfO7A==

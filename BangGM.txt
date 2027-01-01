@@ -1,17 +1,14 @@
 sanpham=BangGM
-phienban=1.04.7
+phienban=1.04.9
 game=6b37356a
 tengame=1.0.4
-file=BangGM-1.04.7.zip
-co=4265098
-sha256=28dbd294df019512c377ff66405c5929dcd2f08fe742f82595e757071c8c6134
-moi=Học kỹ năng theo nghề: chọn kỹ năng và cấp muốn học, tool tự lấy sách, thêm điểm và học giúp bạn
-moi=Cửa sổ mini luôn nổi trên game, bạn tự chọn nút cần dùng
-moi=Nút Hồi phục: đầy máu, ma pháp, thể lực và xóa hồi chiêu
-moi=Đánh dấu yêu thích và xem mục dùng gần đây cho vật phẩm, bản đồ, quái, thú cưng
-moi=Lưu vị trí đang đứng để quay lại bất cứ lúc nào
-moi=Kéo các acc khác về chỗ mình hoặc bay tới một acc
-moi=Gọi thú cưng, đặt tên và chọn cách đánh
-moi=Tăng cấp, danh vọng và nhận kinh nghiệm gia tộc
+file=BangGM-1.04.9.zip
+co=5183785
+sha256=a629eba1fd66f0a24ddd11c974196793ce410296ec0b84158b0201b5ee0194dc
+moi=Tạo đồ theo ý: tự chọn phẩm chất, hệ, thuộc tính, xích linh hồn, số sao và lỗ khảm cho đồ muốn có
+moi=Tăng sao và cường hóa đồ đang mặc hoặc đang có trong túi, luôn thành công
+moi=Tăng sát thương theo % và cộng sát thương chuẩn ở tab Nhân vật
+moi=Nút Gọi đi train ở tab Nhân vật: đưa cả tổ đội tới đúng chỗ bạn đang đứng, kể cả người ở bản đồ khác
+moi=Chỉ chuột vào thú cưng để xem hình, cấp và máu trước khi gọi
 moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
-ky=DVvj+5TeZSK9fHf7+XnSvV1ieb0sWLTXQlCwNM7XnJ+PTK61TKqfcLxuWEEkbbeC2GRRxVVm9qvRU+Nt80F6bQ==
+ky=Ofd+ZOVOfwgu36CET4czwxbk/FOF0Y/D0oZn9E/Z82f5Qq89OhNdCH7HEdkhueIiEhIXQinQqNtqvcebPrnGug==
