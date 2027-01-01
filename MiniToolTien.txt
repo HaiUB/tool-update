@@ -1,8 +1,10 @@
 sanpham=MiniToolTien
-phienban=1.04.6
+phienban=1.04.7
 game=6b37356a
 tengame=1.0.4
-file=MiniToolTien-1.04.6.zip
-co=152813
-sha256=25754ab5999e4c5891d82a874a513a576445f44feb1547d5aa103c3716160785
-ky=7MO+9Cfdrh17gJyGL6ufj8S7JIysKO+M/1u6ZcC1af/jaDDB8IDXFGJHflku0gf4pKOyiotu7GZGplTBaAtyjw==
+file=MiniToolTien-1.04.7.zip
+co=172831
+sha256=b9988e4139134af420ea95a01e5ff3a58ed9d7443212c2a23668d4cf4dc58933
+moi=Học kỹ năng theo nghề: chọn kỹ năng và cấp muốn học, tool tự lấy sách, thêm điểm và học giúp bạn
+moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
+ky=Mwco2koWxhLyrSdwsckbSSUPGRTFNZ8+KO+d2G0lZA2tE+120EHNi2jo4tF0ERwawcXdjplq83XEfvx4sD05Mw==

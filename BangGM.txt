@@ -1,8 +1,17 @@
 sanpham=BangGM
-phienban=1.04.6
+phienban=1.04.7
 game=6b37356a
 tengame=1.0.4
-file=BangGM-1.04.6.zip
-co=4235962
-sha256=f32152dded7bfa5b0872fbacd4e496872507fa0ac5c4e93e4c4d6509cbfdd64f
-ky=wAbLcGfsCK0jBjPsa6HSiJB8eTdtb53KIWqAzVBvnykFlRKyfLxBw+eedV7V2CAyZx71bNxgQtls+fapCQ9OaA==
+file=BangGM-1.04.7.zip
+co=4265098
+sha256=28dbd294df019512c377ff66405c5929dcd2f08fe742f82595e757071c8c6134
+moi=Học kỹ năng theo nghề: chọn kỹ năng và cấp muốn học, tool tự lấy sách, thêm điểm và học giúp bạn
+moi=Cửa sổ mini luôn nổi trên game, bạn tự chọn nút cần dùng
+moi=Nút Hồi phục: đầy máu, ma pháp, thể lực và xóa hồi chiêu
+moi=Đánh dấu yêu thích và xem mục dùng gần đây cho vật phẩm, bản đồ, quái, thú cưng
+moi=Lưu vị trí đang đứng để quay lại bất cứ lúc nào
+moi=Kéo các acc khác về chỗ mình hoặc bay tới một acc
+moi=Gọi thú cưng, đặt tên và chọn cách đánh
+moi=Tăng cấp, danh vọng và nhận kinh nghiệm gia tộc
+moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
+ky=DVvj+5TeZSK9fHf7+XnSvV1ieb0sWLTXQlCwNM7XnJ+PTK61TKqfcLxuWEEkbbeC2GRRxVVm9qvRU+Nt80F6bQ==
