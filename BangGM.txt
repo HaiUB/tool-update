@@ -1,14 +1,13 @@
 sanpham=BangGM
-phienban=1.04.9
+phienban=1.04.10
 game=6b37356a
 tengame=1.0.4
-file=BangGM-1.04.9.zip
-co=5183785
-sha256=a629eba1fd66f0a24ddd11c974196793ce410296ec0b84158b0201b5ee0194dc
-moi=Tạo đồ theo ý: tự chọn phẩm chất, hệ, thuộc tính, xích linh hồn, số sao và lỗ khảm cho đồ muốn có
-moi=Tăng sao và cường hóa đồ đang mặc hoặc đang có trong túi, luôn thành công
-moi=Tăng sát thương theo % và cộng sát thương chuẩn ở tab Nhân vật
-moi=Nút Gọi đi train ở tab Nhân vật: đưa cả tổ đội tới đúng chỗ bạn đang đứng, kể cả người ở bản đồ khác
-moi=Chỉ chuột vào thú cưng để xem hình, cấp và máu trước khi gọi
+file=BangGM-1.04.10.zip
+co=5239041
+sha256=15111fd61533f6048d450c5d71cbaec7b4b308fbc76181d800c3da8c3fa29c4a
+moi=Đổi hệ của đồ đang mặc hoặc đang có trong túi, trong mục Tăng sao và cường hóa
+moi=Thêm hoặc sửa người chế tạo trang bị khi tạo đồ và khi cường hóa
+moi=Chọn khóa đồ để món đồ được tính vào bộ trang bị
+moi=Khi đang tạo đồ hoặc cường hóa, tool hiện thông báo để bạn biết cần chờ
 moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
-ky=Ofd+ZOVOfwgu36CET4czwxbk/FOF0Y/D0oZn9E/Z82f5Qq89OhNdCH7HEdkhueIiEhIXQinQqNtqvcebPrnGug==
+ky=nImaasVuYnxdoD4fnvz1D1bmiwjDxLJIgyjfiDGzybCrDwxvzIJbj3CLxJ1VVQLbz5mt+SgbLmcVzft6h8pHOA==
