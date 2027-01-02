@@ -1,13 +1,12 @@
 sanpham=BangGM
-phienban=1.04.10
+phienban=1.04.11
 game=6b37356a
 tengame=1.0.4
-file=BangGM-1.04.10.zip
-co=5239041
-sha256=15111fd61533f6048d450c5d71cbaec7b4b308fbc76181d800c3da8c3fa29c4a
-moi=Đổi hệ của đồ đang mặc hoặc đang có trong túi, trong mục Tăng sao và cường hóa
-moi=Thêm hoặc sửa người chế tạo trang bị khi tạo đồ và khi cường hóa
-moi=Chọn khóa đồ để món đồ được tính vào bộ trang bị
-moi=Khi đang tạo đồ hoặc cường hóa, tool hiện thông báo để bạn biết cần chờ
+file=BangGM-1.04.11.zip
+co=5239810
+sha256=49f259f436d7355635644c808a456a8846421aa6f62ae7e9248ec78f6f5cb4f4
+moi=Sửa hệ, người chế tạo, khóa, sao của đồ đang mặc thì chỉ số nhân vật đổi ngay, không cần thoát game
+moi=Dòng "Bộ trang bị do … chế tạo" cập nhật ngay sau khi sửa đồ
+moi=Thêm ghi chú về điều kiện để được cộng chỉ số bộ trang bị
 moi=Sau khi cập nhật, hãy thoát hết game rồi mở lại
-ky=nImaasVuYnxdoD4fnvz1D1bmiwjDxLJIgyjfiDGzybCrDwxvzIJbj3CLxJ1VVQLbz5mt+SgbLmcVzft6h8pHOA==
+ky=d7liykiEwn5HHBfifPUgE5A82nIl/CgdFI2wzzu/nud1Mb6vNJkOp5QQvjFn97k9grjLFcmmoAh7B/Eiafs9kQ==
